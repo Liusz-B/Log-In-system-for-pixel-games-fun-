@@ -1,0 +1,101 @@
+/* <weight>: Use a value from 400 to 700*/
+/*<uniquifier>: Use a unique and descriptive class name*/
+.pixelify-sans-uniquifier{
+  font-family: "Pixelify Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:weight;
+  font-style:normal;
+}
+
+*{
+    border: 0;
+    margin: 0;
+    box-sizing:border-box;
+
+}
+
+/*For scrolling*/
+body{
+    background-color:#2d3047 ;
+    overflow: scroll;
+}
+
+/*Adventure! Upgrade*/
+.Text h1{
+    text-align: center;
+    color: whitesmoke;
+    font-family:"Pixelify Sans",sans-serif;
+    font-weight: 490;
+    font-style: normal;
+
+    
+}
+
+
+.container{
+    min-width: fit-content;
+    min-height: fit-content;
+}
+
+
+/*This is the form for the decoration*/
+form{       
+    background-color:#FF6663;
+    border-radius: 1.5rem;
+    border:5rem;
+    margin:14rem;
+    padding:2rem;
+}
+
+P{  
+    padding:1.2rem 0.5rem;
+}
+
+/*Placeholder*/
+/*Beyond the Magic Let's play the amazing world fantastic games*/
+.Content h1{
+    justify-content: center;
+    color: #000;
+    text-align: center;
+    justify-content: center;
+    font-family:"Pixelify Sans",sans-serif;
+    font-weight: 490;
+    font-style: normal;
+
+
+}
+
+
+
+/*This is the button*/
+button{
+    font-family:"Pixelify Sans",sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    flex: content;
+    justify-content: flex-end;
+    align-items: center;
+
+
+    /*Decoration*/
+  padding: 1.3em 1.5rem;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  font-weight: 500;
+  color: #000;
+  background-color: #fff;
+  border: none;
+  border-radius: 3.5rem;
+  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease 0s;
+  cursor: pointer;
+  outline: none;
+}
+
+
+button:hover{
+  background-color:#DF7373;
+  box-shadow: 0px 15px 20px rgba(0, 0, 0, 0.4);
+  color: #fff;
+  transform: translateY(-2px);
+}
